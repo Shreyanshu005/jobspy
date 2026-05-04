@@ -4,7 +4,7 @@
 
 ## Features
 
-- Scrapes job postings from **LinkedIn**, **Indeed**, **Glassdoor**, **Google**, **ZipRecruiter**, & other job boards concurrently
+- Scrapes job postings from **LinkedIn**, **Indeed**, **Glassdoor**, **Google**, **ZipRecruiter**, **Naukri**, **Bayt**, & **BDJobs** concurrently
 - Aggregates the job postings in a dataframe
 - Proxies support to bypass blocking
 
@@ -47,10 +47,10 @@ jobs.to_csv("jobs.csv", quoting=csv.QUOTE_NONNUMERIC, escapechar="\\", index=Fal
 SITE           TITLE                             COMPANY           CITY          STATE  JOB_TYPE  INTERVAL  MIN_AMOUNT  MAX_AMOUNT  JOB_URL                                            DESCRIPTION
 indeed         Software Engineer                 AMERICAN SYSTEMS  Arlington     VA     None      yearly    200000      150000      https://www.indeed.com/viewjob?jk=5e409e577046...  THIS POSITION COMES WITH A 10K SIGNING BONUS!...
 indeed         Senior Software Engineer          TherapyNotes.com  Philadelphia  PA     fulltime  yearly    135000      110000      https://www.indeed.com/viewjob?jk=da39574a40cb...  About Us TherapyNotes is the national leader i...
-linkedin       Software Engineer - Early Career  Lockheed Martin   Sunnyvale     CA     fulltime  yearly    None        None        https://www.linkedin.com/jobs/view/3693012711      Description:By bringing together people that u...
-linkedin       Full-Stack Software Engineer      Rain              New York      NY     fulltime  yearly    None        None        https://www.linkedin.com/jobs/view/3696158877      Rain’s mission is to create the fastest and ea...
-zip_recruiter Software Engineer - New Grad       ZipRecruiter      Santa Monica  CA     fulltime  yearly    130000      150000      https://www.ziprecruiter.com/jobs/ziprecruiter...  We offer a hybrid work environment. Most US-ba...
-zip_recruiter Software Developer                 TEKsystems        Phoenix       AZ     fulltime  hourly    65          75          https://www.ziprecruiter.com/jobs/teksystems-0...  Top Skills' Details• 6 years of Java developme...
+50: linkedin       Software Engineer - Early Career  Lockheed Martin   Sunnyvale     CA     fulltime  yearly    None        None        https://www.linkedin.com/jobs/view/3693012711      Description:By bringing together people that u...
+51: linkedin       Full-Stack Software Engineer      Rain              New York      NY     fulltime  yearly    None        None        https://www.linkedin.com/jobs/view/3696158877      Rain’s mission is to create the fastest and ea...
+52: zip_recruiter Software Engineer - New Grad       ZipRecruiter      Santa Monica  CA     fulltime  yearly    130000      150000      https://www.ziprecruiter.com/jobs/ziprecruiter...  We offer a hybrid work environment. Most US-ba...
+53: zip_recruiter Software Developer                 TEKsystems        Phoenix       AZ     fulltime  hourly    65          75          https://www.ziprecruiter.com/jobs/teksystems-0...  Top Skills' Details• 6 years of Java developme...
 
 ```
 
@@ -59,7 +59,7 @@ zip_recruiter Software Developer                 TEKsystems        Phoenix      
 ```plaintext
 Optional
 ├── site_name (list|str): 
-|    linkedin, zip_recruiter, indeed, glassdoor, google, bayt, bdjobs
+|    linkedin, zip_recruiter, indeed, glassdoor, google, bayt, bdjobs, naukri
 |    (default is all)
 │
 ├── search_term (str)
@@ -82,7 +82,7 @@ Optional
 ├── is_remote (bool)
 │
 ├── results_wanted (int): 
-|    number of job results to retrieve for each site specified in 'site_name'
+|    number of job results to retrieve for each site specified in 'site_name' (default is 15)
 │
 ├── easy_apply (bool): 
 |    filters for jobs that are hosted on the job board site (LinkedIn easy apply filter no longer works)
@@ -91,7 +91,7 @@ Optional
 |    override the default user agent which may be outdated
 │
 ├── description_format (str): 
-|    markdown, html (Format type of the job descriptions. Default is markdown.)
+|    markdown, html, plain (Format type of the job descriptions. Default is markdown.)
 │
 ├── offset (int): 
 |    starts the search from an offset (e.g. 25 will start the search from the 25th result)
@@ -102,7 +102,7 @@ Optional
 │
 ├── verbose (int) {0, 1, 2}: 
 |    Controls the verbosity of the runtime printouts 
-|    (0 prints only errors, 1 is errors+warnings, 2 is all logs. Default is 2.)
+|    (0 prints only errors, 1 is errors+warnings, 2 is all logs. Default is 0.)
 
 ├── linkedin_fetch_description (bool): 
 |    fetches full description and direct job url for LinkedIn (Increases requests by O(n))
@@ -150,24 +150,24 @@ parameter to narrow down the location, e.g. city & state if necessary.
 
 You can specify the following countries when searching on Indeed (use the exact name, * indicates support for Glassdoor):
 
-|                      |              |            |                |
-|----------------------|--------------|------------|----------------|
-| Argentina            | Australia*   | Austria*   | Bahrain        |
-| Belgium*             | Brazil*      | Canada*    | Chile          |
-| China                | Colombia     | Costa Rica | Czech Republic |
-| Denmark              | Ecuador      | Egypt      | Finland        |
-| France*              | Germany*     | Greece     | Hong Kong*     |
-| Hungary              | India*       | Indonesia  | Ireland*       |
-| Israel               | Italy*       | Japan      | Kuwait         |
-| Luxembourg           | Malaysia     | Mexico*    | Morocco        |
-| Netherlands*         | New Zealand* | Nigeria    | Norway         |
-| Oman                 | Pakistan     | Panama     | Peru           |
-| Philippines          | Poland       | Portugal   | Qatar          |
-| Romania              | Saudi Arabia | Singapore* | South Africa   |
-| South Korea          | Spain*       | Sweden     | Switzerland*   |
-| Taiwan               | Thailand     | Turkey     | Ukraine        |
-| United Arab Emirates | UK*          | USA*       | Uruguay        |
-| Venezuela            | Vietnam*     |            |                |
+| Argentina            | Australia*   | Austria*     | Bahrain        |
+| Bangladesh           | Belgium*     | Brazil*      | Bulgaria       |
+| Canada*              | Chile        | China        | Colombia       |
+| Costa Rica           | Croatia      | Cyprus       | Czech Republic |
+| Denmark              | Ecuador      | Egypt        | Estonia        |
+| Finland              | France*      | Germany*     | Greece         |
+| Hong Kong*           | Hungary      | India*       | Indonesia      |
+| Ireland*             | Israel       | Italy*       | Japan          |
+| Kuwait               | Latvia       | Lithuania     | Luxembourg     |
+| Malaysia             | Malta        | Mexico*      | Morocco        |
+| Netherlands*         | New Zealand* | Nigeria      | Norway         |
+| Oman                 | Pakistan     | Panama       | Peru           |
+| Philippines          | Poland       | Portugal     | Qatar          |
+| Romania              | Saudi Arabia | Singapore*   | Slovakia       |
+| Slovenia             | South Africa | South Korea  | Spain*         |
+| Sweden               | Switzerland* | Taiwan       | Thailand       |
+| Turkey               | Ukraine      | UAE          | UK*            |
+| USA*                 | Uruguay      | Venezuela    | Vietnam*       |
 
 ### **Bayt**
 
@@ -216,10 +216,14 @@ This searches the description/title and must include software, summer, 2025, one
 
 ```plaintext
 JobPost
+├── id
+├── site
 ├── title
 ├── company
 ├── company_url
+├── company_url_direct
 ├── job_url
+├── job_url_direct
 ├── location
 │   ├── country
 │   ├── city
@@ -227,17 +231,18 @@ JobPost
 ├── is_remote
 ├── description
 ├── job_type: fulltime, parttime, internship, contract
-├── job_function
-│   ├── interval: yearly, monthly, weekly, daily, hourly
-│   ├── min_amount
-│   ├── max_amount
-│   ├── currency
-│   └── salary_source: direct_data, description (parsed from posting)
+├── interval: yearly, monthly, weekly, daily, hourly
+├── min_amount
+├── max_amount
+├── currency
+├── salary_source: direct_data, description (parsed from posting)
 ├── date_posted
-└── emails
+├── emails
+└── listing_type
 
 Linkedin specific
-└── job_level
+├── job_level
+└── job_function
 
 Linkedin & Indeed specific
 └── company_industry
@@ -245,8 +250,8 @@ Linkedin & Indeed specific
 Indeed specific
 ├── company_country
 ├── company_addresses
-├── company_employees_label
-├── company_revenue_label
+├── company_num_employees
+├── company_revenue
 ├── company_description
 └── company_logo
 

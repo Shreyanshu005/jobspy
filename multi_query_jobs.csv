@@ -1,0 +1,251 @@
+"id","site","job_url","job_url_direct","title","company","location","date_posted","job_type","salary_source","interval","min_amount","max_amount","currency","is_remote","job_level","job_function","listing_type","emails","description","company_industry","company_url","company_logo","company_url_direct","company_addresses","company_num_employees","company_revenue","company_description","skills","experience_range","company_rating","company_reviews_count","vacancy_count","work_from_home_type"
+"in-f837285b80f17656","indeed","https://www.indeed.com/viewjob?jk=f837285b80f17656","https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200660997-3760_rxr-663&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200660997-3760%2Fios-software-development-engineer-proactive-on-device%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Dcb7d16c0-46ba-11f1-977f-83c463778d03%26rx_job%3D200660997-3760_rxr-663%26rx_medium%3Dcpc%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20260504T060409Z%26rx_vp%3Dcpc%26team%3DSFTWR","iOS Software Development Engineer, Proactive - On-Device","Apple","Santa Clara, CA, US","2026-05-03","","direct_data","yearly",147400.0,272100.0,"USD",False,"","","","","AI represents a unique opportunity to elevate Apple’s products and revolutionize the way hundreds of millions of people access information on their devices. Our team is pushing the boundaries of Apple Intelligence and innovative search technologies, all while running a low latency production service and keeping user privacy at the forefront.  
+  
+We are looking for a software engineer to build and maintain infrastructure powering on-device search technologies across Apple's ecosystem. In this role, you'll collaborate with world-class teams in machine learning, natural language processing, and platform infrastructure to deliver private, fast, and intelligent user experiences. Your work will directly impact how users interact with information across iPhone, iPad, Mac, and more.  
+  
+**Description**  
+  
+As an Infrastructure Engineer on our team, you will play a critical role in supporting on-device systems and models that power Apple’s personal search capabilities. Our team owns models and engineering systems responsible for query understanding of users' questions about their personal content, with a focus on user privacy and efficiency. You’ll contribute to fast, scalable and privacy-preserving infrastructure, working closely with teams across NLP, application frameworks, and OS technologies. Your solutions will integrate with other Siri and Search capabilities to enable powerful user experiences. We value engineers who are passionate about infrastructure, enthusiastic about cross-functional collaboration, and motivated by the challenges of working at scale!"",""responsibilities"":""Designing and maintaining robust infrastructure for on-device search systems.  
+  
+Building durable and reusable components with long-term evolution in mind.  
+  
+Collaborating across teams to adapt and optimize ML/NLP technologies for Apple’s software stack.  
+  
+Ensuring user privacy by using Apple’s secure and on-device architecture.  
+  
+**Preferred Qualifications**  
+  
+Experience developing for Apple platforms  
+  
+Familiarity with profiling tools and performance optimization techniques  
+  
+Background in search, indexing, or natural language processing technologies  
+  
+Experience working on privacy-preserving infrastructure and on-device ML  
+  
+**Minimum Qualifications**  
+  
+2+ years of experience in Swift, Objective-C, or C++  
+  
+Experience designing and maintaining CI/CD pipelines  
+  
+Strong scripting skills in Python, Bash, or similar  
+  
+Proficiency in automating workflows and deployment tasks  
+  
+Capable of analyzing and debugging large-scale systems and datasets  
+  
+Bachelor’s degree in Computer Science or equivalent practical experience"",""internalDetails"":null  
+  
+**Pay & Benefits**  
+  
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $147,400 and $272,100, and your base pay will depend on your skills, qualifications, experience, and location.  
+  
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple's discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple's Employee Stock Purchase Plan. You'll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses - including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+  
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.","","https://www.indeed.com/cmp/Apple","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/60c39b87a9a4eaa4df878c716840f84d","http://www.apple.com","Cupertino, CA","10,000+","more than $10B (USD)","This is where you can do the best work of your life.","","","","","",""
+"in-11fdc097c43efe24","indeed","https://www.indeed.com/viewjob?jk=11fdc097c43efe24","https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200659668-0836_rxr-663&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200659668-0836%2Fsoftware-engineer-systems%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Dc949951e-46ba-11f1-977f-778fc5e72fc6%26rx_job%3D200659668-0836_rxr-663%26rx_medium%3Dcpc%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20260504T060409Z%26rx_vp%3Dcpc%26team%3DSFTWR","Software Engineer - Systems","Apple","Cupertino, CA, US","2026-05-03","fulltime","direct_data","yearly",147400.0,220900.0,"USD",False,"","","","","Imagine what you can do here. Apple is a place where extraordinary people gather to do their lives best work. Together we create products and experiences people once couldn’t have imagined, and now, can’t imagine living without. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do.  
+  
+**Description**  
+  
+APPLE INC has the following available in Cupertino, California and various unanticipated locations throughout the USA. Develop applications and frameworks to interact with and manage devices and simulators running Apple's macOS, iOS, tvOS, watchOS, and visionOS platforms. Apply personal experience to enhance and augment the tools used every day. Responsible for developing features and improving the quality of the team’s core product. Work closely with cross-functional partners across the company to deliver features that enhance the user and developer experience. Work on technical challenges with a diverse team that delivers high quality products that serve as a foundation for the developer experience at Apple. 40 hours/week. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $147,400 - $220,900/yr and your base pay will depend on your skills, qualifications, experience, and location.  
+  
+PAY & BENEFITS: Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses - including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits: https://www.apple.com/careers/us/benefits.html.  
+  
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.  
+  
+**Preferred Qualifications**  
+  
+N/A  
+  
+**Minimum Qualifications**  
+  
+Bachelor’s degree or foreign equivalent in Computer Science or related field and 1 year of experience in job offered or related occupation.  
+  
+Experience and/or education must include:  
+  
+Developing system level services and frameworks for macOS, iOS, tvOS, and watchOS leveraging XPC.  
+  
+Using performance analysis tools to analyze network, disk, and CPU utilization and drive improvements.  
+  
+Using Swift and Objective-C as a primary development language for services  
+  
+Using Python for CI infrastructure and scripting  
+  
+Utilizing IPC and RPC for multi-process / multi-device services with Apple products  
+  
+Using Swift Concurrency for task management in services  
+  
+Creating and maintaining test suites and CI workflows based on XCTest  
+  
+Triaging test failures and customer-reported bugs  
+  
+Using CoreAnalytics to develop field analytics and creating dashboards to analyze those field analytics for comprehensive system monitoring and alerting"",""internalDetails"":null","","https://www.indeed.com/cmp/Apple","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/60c39b87a9a4eaa4df878c716840f84d","http://www.apple.com","Cupertino, CA","10,000+","more than $10B (USD)","This is where you can do the best work of your life.","","","","","",""
+"in-8179b9c739829880","indeed","https://www.indeed.com/viewjob?jk=8179b9c739829880","https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200660601-0836_rxr-663&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200660601-0836%2Fsenior-infrastructure-engineer-special-projects%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Dd05af80a-46ba-11f1-977f-8f1cc2baf0c8%26rx_job%3D200660601-0836_rxr-663%26rx_medium%3Dcpc%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20260504T060409Z%26rx_vp%3Dcpc%26team%3DSFTWR","Senior Infrastructure Engineer - Special Projects","Apple","Cupertino, CA, US","2026-05-03","","direct_data","yearly",181100.0,318400.0,"USD",False,"","","","","Apple is where individual imaginations gather together to do great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. We’d love to work with you.  
+  
+**Description**  
+  
+The Special Projects team nurtures state-of-the-art intelligence ideas into powerful, usable features and systems. We work with the latest AI research and our talented research teams to build innovative applications of those ideas on Apple platforms. A key part of the team success incoludes building high quality infrastructure and tooling for ML inference and evaluation.. These systems and infrastructure use both internal and external technologies to help the team move quickly."",""responsibilities"":""Research, discuss, and debate the latest in intelligence capabilities across the industry, and the ways those capabilities could form the foundation of future Apple features and products. Including which ones are not a good fit.  
+  
+Implement or modify existing backend infrastructure using containers and cloud-native technologies.  
+  
+Partner closely with other teams to design, build, and own evaluation systems.  
+  
+Implement Python and Apple-native tooling and systems to support the team.  
+  
+Create robust, scalable architectures for systems that handle data orchestration for AI features  
+  
+Build tools that help make complex AI systems observable, understandable and debuggable  
+  
+**Preferred Qualifications**  
+  
+Experience bringing AI systems from research to production  
+  
+Experience building large-scale ML evaluation systems with any technical stack  
+  
+Experience with Swift and writing Swift applications on client and server  
+  
+Experience writing code to network and connect and synchronize multiple devices under test  
+  
+**Minimum Qualifications**  
+  
+Proficiency in at least one modern language like Go, TypeScript, Swift, or equivalent.  
+  
+Familiarity with Python  
+  
+Experience with VM & Container technologies (Docker, Kubernetes, etc.)(  
+  
+Experience building web services, and full stack web applications  
+  
+Experience with Continuous Integration / Continuous Delivery systems  
+  
+Collaboration skills and experience working both with small teams and across multiple teams"",""internalDetails"":null  
+  
+**Pay & Benefits**  
+  
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $181,100 and $318,400, and your base pay will depend on your skills, qualifications, experience, and location.  
+  
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple's discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple's Employee Stock Purchase Plan. You'll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses - including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+  
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.","","https://www.indeed.com/cmp/Apple","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/60c39b87a9a4eaa4df878c716840f84d","http://www.apple.com","Cupertino, CA","10,000+","more than $10B (USD)","This is where you can do the best work of your life.","","","","","",""
+"in-b1395057cd2687d5","indeed","https://www.indeed.com/viewjob?jk=b1395057cd2687d5","https://www.amazon.jobs/jobs/10407307/software-dev-engineer-iii--amazon-interactive-video-service-ivs?cmpid=DA_INAD200785B","Software Dev Engineer III , Amazon Interactive Video Service (IVS)","Amazon.com","San Francisco, CA, US","2026-02-12","fulltime","direct_data","yearly",193300.0,261500.0,"USD",False,"","","","","**DESCRIPTION**
+---------------
+
+Amazon Interactive Video Service (Amazon IVS) is AWS's fully managed live streaming service, built on the same battle-tested technology that powers Twitch and trusted by thousands of enterprises across gaming, social, live commerce, sports, and entertainment.
+  
+  
+Our mission: enable developers to build communities around live video. We handle everything from ingest to processing to delivery at global scale, so developers can focus on creating interactive, engaging live experiences for their audiences. Whether you're streaming to tens of millions of concurrent viewers or just getting started, Amazon IVS removes the complexity so developers can move fast.
+  
+  
+IVS’s Video Client SDK team is looking for experienced mobile engineers to build a multi-platform broadcasting and playback system that works everywhere people want to create and consume video. We own the Real Time, Broadcast, and Video Player SDKs that power our customers' live video experiences. As a software engineer in the Mobile Client SDK Team reporting to the Director of Client Engineering, you will create and refine a media experience used by millions of users all over the world.  
+  
+Key job responsibilities  
+
+* Develop and maintain our video playback, broadcast, and real-time SDKs for iOS
+* Collaborate with backend video teams that support low-latency and real-time media broadcasting and playback
+* Build reliable unit, integration, and end-to-end tests
+* Stay current on Apple platform developments, media frameworks, and streaming technologies
+
+  
+A day in the life  
+You might start the morning investigating a customer-reported playback issue, digging into AVFoundation behavior across iOS versions. By midmorning you're building new playback functionality in our HLS Player SDK including API design, implementing for functionality in C++, crafting platform specific bindings, and testing across a range of devices. After lunch you're reviewing a teammate's PR for the real-time SDK, discussing codec tradeoffs with the backend team, and running integration tests to make sure nothing regressed. The work spans the full media stack on Apple platforms and no two days look the same.  
+  
+About the team  
+Amazon Interactive Video Service (IVS) is a managed live streaming solution that helps customers create interactive video experiences at scale. We power some of the world's largest streaming platforms, including Twitch, enabling businesses and developers to add live video and real-time interactivity to their applications without managing complex video infrastructure.  
+  
+We build innovative solutions that democratize live video streaming technology. You'll work with talented engineers who are passionate about solving complex challenges and creating seamless, low-latency, and real-time streaming experiences. If you're excited about shaping the future of interactive live video, join us as we continue to expand our capabilities and empower customers worldwide.
+
+**BASIC QUALIFICATIONS**
+------------------------
+
+* 5+ years of non-internship professional software development experience
+* 5+ years of programming with at least one software programming language experience
+* 5+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+* Experience as a mentor, tech lead or leading an engineering team
+* Strong background in foundational iOS/Apple platform technologies and languages such as Swift, Objective-C, and UIKit/SwiftUI
+
+**PREFERRED QUALIFICATIONS**
+----------------------------
+
+* 5+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience
+* Bachelor's degree in computer science or equivalent
+* Experience programming languages such as C/C++, Python, Java or Perl
+* Experience building cross-platform libraries/SDKs and shipping successful software products
+* Familiarity with video streaming technologies (HLS, LL-HLS, DASH) and codecs such as H.264, H.265, and AV1
+* Experience with Apple media frameworks (AVFoundation, VideoToolbox, AudioToolbox, Core Media)
+
+  
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+
+  
+USA, CA, San Francisco - 193,300.00 - 261,500.00 USD annually  
+USA, WA, Seattle - 168,100.00 - 227,400.00 USD annually","Internet And Software","https://www.indeed.com/cmp/Amazon.com","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3e9d43f5c277de169808abdcaf49ba2c","https://www.amazon.jobs","440 Terry Ave N, Seattle, WA, United States, Washington","10,000+","more than $10B (USD)","Our mission is to be Earth's most customer-centric company.","","","","","",""
+"in-fd57aaa99a7ac684","indeed","https://www.indeed.com/viewjob?jk=fd57aaa99a7ac684","https://www.amazon.jobs/jobs/3140396/senior-design-technologist-prime-video?cmpid=DA_INAD200785B","Senior Design Technologist, Prime Video","Amazon.com","San Francisco, CA, US","2025-11-24","fulltime","direct_data","yearly",154200.0,239900.0,"USD",False,"","","","","**DESCRIPTION**
+---------------
+
+Are you interested in shaping the future of entertainment? Do you want to define the next generation of how and what Amazon customers are watching? Prime Video is changing the way people watch movies and TV. From one service, we’re delivering versatile ways to watch hundreds of thousands of movies, TV series, and live events on the web, mobile, and TV. Our service is available in more than 200 territories globally, and we’re just getting started.  
+  
+Working closely with business and technology partners, we use research, design, and prototyping to guide early product development, bring clarity to engineering goals, and develop a customer-centric point of view. This is where you come in.  
+  
+As a Senior Design Technologist, you'll be a key part of our Experience Design organization. Your role will be all about proving, advancing, and evolving forward-looking UX concepts through prototyping and hands-on product work. You'll work alongside other design technologists to bring design ideas (interactions, visuals, motion) to life.  
+  
+Key job responsibilities  
+
+* Build high-quality, functional prototypes that convey and advance the vision of future products
+* Collaborate with design leadership and key stakeholders throughout the product lifecycle
+* Work alongside designers, researchers, PMs, and engineers to drive concepts from idea to implementation
+* Advance design thinking by leveraging your platform expertise (e.g. web, mobile, TV)
+* Thrive in a fast-paced, iterative environment with ambiguous challenges and brand new customer experiences
+
+  
+A day in the life  
+As a Senior Design Technologist at Prime Video, you’ll have the opportunity to wear many hats. We build prototypes across the Prime Video customer journey from helping customers discover their favorite content to designing new playback experiences including X-Ray, live sports, and advertising. Our team builds high-fidelity prototypes for TV, mobile and web clients using frontend technologies such as HTML/CSS/JS, React.js, Redux and Motion.js. Our team develops prototypes using AWS Bedrock to envision brand new Gen AI powered experiences for our customers.  
+  
+About the team  
+We’re scrappy yet detailed-oriented, knowing when to build quickly versus diving into the details to produce higher fidelity prototypes. We bring our own design vision and support our design and engineering partners to help them ship faster. We also partner closely with UX researchers to create new experiences that our customers get to test and provide feedback on. Our prototypes are demoed to senior leadership to showcase what the future of Prime Video will look and feel like for our customers.
+
+**BASIC QUALIFICATIONS**
+------------------------
+
+* 7+ years of front-end technologist, engineer, or UX prototyper experience
+* Have an available online portfolio
+* Have coding samples in front end programming languages
+* Experience developing visually polished, engaging, and highly fluid UX prototypes
+* Experience collaborating with UX, Product, and technical partners
+
+**PREFERRED QUALIFICATIONS**
+----------------------------
+
+* Knowledge of databases and AWS database services: ElasticSearch, Redshift, DynamoDB
+* Experience with machine learning (ML) tools and methods
+* Experience in one or more of the following: Native mobile development (Android/iOS), Python, Objective-C, Swift, C#, HTML5/CSS3/JavaScript, web and server programming and Responsive/Adaptive design, Java, SQL
+
+  
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+
+  
+USA, CA, Culver City - 154,200.00 - 208,600.00 USD annually  
+USA, CA, San Francisco - 177,300.00 - 239,900.00 USD annually  
+USA, WA, SEATTLE - 154,200.00 - 208,600.00 USD annually","Internet And Software","https://www.indeed.com/cmp/Amazon.com","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3e9d43f5c277de169808abdcaf49ba2c","https://www.amazon.jobs","440 Terry Ave N, Seattle, WA, United States, Washington","10,000+","more than $10B (USD)","Our mission is to be Earth's most customer-centric company.","","","","","",""
+"li-4407961711","linkedin","https://www.linkedin.com/jobs/view/4407961711","","Software Engineer, iOS","Tinder","San Francisco, CA","2026-05-01","","","","","","",False,"","","","","","","https://www.linkedin.com/company/tinder-incorporated","","","","","","","","","","","",""
+"li-4407956792","linkedin","https://www.linkedin.com/jobs/view/4407956792","","Software Engineer, iOS","Tinder","Palo Alto, CA","2026-05-01","","","","","","",False,"","","","","","","https://www.linkedin.com/company/tinder-incorporated","","","","","","","","","","","",""
+"li-4407351357","linkedin","https://www.linkedin.com/jobs/view/4407351357","","Software Engineer, Mobile iOS, Maps","Google","San Francisco, CA","2026-04-30","","","","","","",False,"","","","","","","https://www.linkedin.com/company/google","","","","","","","","","","","",""
+"li-4357406497","linkedin","https://www.linkedin.com/jobs/view/4357406497","","iOS Software Engineer, ChatGPT Engineering","OpenAI","San Francisco, CA","2026-04-29","","","","","","",False,"","","","","","","https://www.linkedin.com/company/openai","","","","","","","","","","","",""
+"li-4408783628","linkedin","https://www.linkedin.com/jobs/view/4408783628","","iOS Developer","SwankTek Inc.","San Leandro, CA","2026-04-28","","","","","","",False,"","","","","","","https://www.linkedin.com/company/swanktek-inc","","","","","","","","","","","",""
+"li-4407498584","linkedin","https://www.linkedin.com/jobs/view/4407498584","","Software Engineer, New Grad (AI)","Notion","San Francisco, CA","2026-04-27","","","","","","",False,"","","","","","","https://www.linkedin.com/company/notionhq","","","","","","","","","","","",""

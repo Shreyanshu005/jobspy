@@ -12,8 +12,8 @@ from jobspy.google import Google
 from jobspy.indeed import Indeed
 from jobspy.linkedin import LinkedIn
 from jobspy.naukri import Naukri
-from jobspy.model import JobType, Location, JobResponse, Country
-from jobspy.model import SalarySource, ScraperInput, Site
+from jobspy.model import JobType, Location, JobResponse, Country, Site
+from jobspy.model import SalarySource, ScraperInput
 from jobspy.util import (
     set_logger_level,
     extract_salary,
@@ -30,7 +30,7 @@ from jobspy.ziprecruiter import ZipRecruiter
 
 def scrape_jobs(
     site_name: str | list[str] | Site | list[Site] | None = None,
-    search_term: str | None = None,
+    search_term: str | list[str] | None = None,
     google_search_term: str | None = None,
     location: str | None = None,
     distance: int | None = 50,
@@ -63,7 +63,7 @@ def scrape_jobs(
         Site.GOOGLE: Google,
         Site.BAYT: BaytScraper,
         Site.NAUKRI: Naukri,
-        Site.BDJOBS: BDJobs,  # Add BDJobs to the scraper mapping
+        Site.BDJOBS: BDJobs,
     }
     set_logger_level(verbose)
     job_type = get_enum_from_value(job_type) if job_type else None
@@ -82,121 +82,124 @@ def scrape_jobs(
         return site_types
 
     country_enum = Country.from_string(country_indeed)
-
-    scraper_input = ScraperInput(
-        site_type=get_site_type(),
-        country=country_enum,
-        search_term=search_term,
-        google_search_term=google_search_term,
-        location=location,
-        distance=distance,
-        is_remote=is_remote,
-        job_type=job_type,
-        easy_apply=easy_apply,
-        description_format=description_format,
-        linkedin_fetch_description=linkedin_fetch_description,
-        results_wanted=results_wanted,
-        linkedin_company_ids=linkedin_company_ids,
-        offset=offset,
-        hours_old=hours_old,
+    search_terms = (
+        [search_term] if isinstance(search_term, (str, type(None))) else search_term
     )
+    site_types = get_site_type()
 
-    def scrape_site(site: Site) -> Tuple[str, JobResponse]:
+    def scrape_site(site: Site, term: str | None) -> Tuple[Site, JobResponse]:
+        scraper_input = ScraperInput(
+            site_type=[site],
+            country=country_enum,
+            search_term=term,
+            google_search_term=google_search_term,
+            location=location,
+            distance=distance,
+            is_remote=is_remote,
+            job_type=job_type,
+            easy_apply=easy_apply,
+            description_format=description_format,
+            linkedin_fetch_description=linkedin_fetch_description,
+            results_wanted=results_wanted,
+            linkedin_company_ids=linkedin_company_ids,
+            offset=offset,
+            hours_old=hours_old,
+        )
         scraper_class = SCRAPER_MAPPING[site]
         scraper = scraper_class(proxies=proxies, ca_cert=ca_cert, user_agent=user_agent)
         scraped_data: JobResponse = scraper.scrape(scraper_input)
         cap_name = site.value.capitalize()
-        site_name = "ZipRecruiter" if cap_name == "Zip_recruiter" else cap_name
-        site_name = "LinkedIn" if cap_name == "Linkedin" else cap_name
-        create_logger(site_name).info(f"finished scraping")
-        return site.value, scraped_data
+        site_name_display = "ZipRecruiter" if cap_name == "Zip_recruiter" else cap_name
+        site_name_display = "LinkedIn" if cap_name == "Linkedin" else cap_name
+        create_logger(site_name_display).info(f"finished scraping for query: {term}")
+        return site, scraped_data
 
-    site_to_jobs_dict = {}
-
-    def worker(site):
-        site_val, scraped_info = scrape_site(site)
-        return site_val, scraped_info
+    all_jobs_data: list[dict] = []
+    seen_job_ids = set()
 
     with ThreadPoolExecutor() as executor:
-        future_to_site = {
-            executor.submit(worker, site): site for site in scraper_input.site_type
-        }
+        futures = []
+        for site in site_types:
+            for term in search_terms:
+                futures.append(executor.submit(scrape_site, site, term))
 
-        for future in as_completed(future_to_site):
-            site_value, scraped_data = future.result()
-            site_to_jobs_dict[site_value] = scraped_data
+        for future in as_completed(futures):
+            site_enum, job_response = future.result()
+            for job in job_response.jobs:
+                if job.id not in seen_job_ids:
+                    job_data = job.dict()
+                    job_data["site"] = site_enum.value
+                    all_jobs_data.append(job_data)
+                    seen_job_ids.add(job.id)
 
     jobs_dfs: list[pd.DataFrame] = []
 
-    for site, job_response in site_to_jobs_dict.items():
-        for job in job_response.jobs:
-            job_data = job.dict()
-            job_url = job_data["job_url"]
-            job_data["site"] = site
-            job_data["company"] = job_data["company_name"]
-            job_data["job_type"] = (
-                ", ".join(job_type.value[0] for job_type in job_data["job_type"])
-                if job_data["job_type"]
+    for job_data in all_jobs_data:
+        job_url = job_data["job_url"]
+        job_data["company"] = job_data["company_name"]
+        job_data["job_type"] = (
+            ", ".join(job_type.value[0] for job_type in job_data["job_type"])
+            if job_data["job_type"]
+            else None
+        )
+        job_data["emails"] = (
+            ", ".join(job_data["emails"]) if job_data["emails"] else None
+        )
+        if job_data["location"]:
+            job_data["location"] = Location(
+                **job_data["location"]
+            ).display_location()
+
+        # Handle compensation
+        compensation_obj = job_data.get("compensation")
+        if compensation_obj and isinstance(compensation_obj, dict):
+            job_data["interval"] = (
+                compensation_obj.get("interval").value
+                if compensation_obj.get("interval")
                 else None
             )
-            job_data["emails"] = (
-                ", ".join(job_data["emails"]) if job_data["emails"] else None
-            )
-            if job_data["location"]:
-                job_data["location"] = Location(
-                    **job_data["location"]
-                ).display_location()
-
-            # Handle compensation
-            compensation_obj = job_data.get("compensation")
-            if compensation_obj and isinstance(compensation_obj, dict):
-                job_data["interval"] = (
-                    compensation_obj.get("interval").value
-                    if compensation_obj.get("interval")
-                    else None
+            job_data["min_amount"] = compensation_obj.get("min_amount")
+            job_data["max_amount"] = compensation_obj.get("max_amount")
+            job_data["currency"] = compensation_obj.get("currency", "USD")
+            job_data["salary_source"] = SalarySource.DIRECT_DATA.value
+            if enforce_annual_salary and (
+                job_data["interval"]
+                and job_data["interval"] != "yearly"
+                and job_data["min_amount"]
+                and job_data["max_amount"]
+            ):
+                convert_to_annual(job_data)
+        else:
+            if country_enum == Country.USA:
+                (
+                    job_data["interval"],
+                    job_data["min_amount"],
+                    job_data["max_amount"],
+                    job_data["currency"],
+                ) = extract_salary(
+                    job_data["description"],
+                    enforce_annual_salary=enforce_annual_salary,
                 )
-                job_data["min_amount"] = compensation_obj.get("min_amount")
-                job_data["max_amount"] = compensation_obj.get("max_amount")
-                job_data["currency"] = compensation_obj.get("currency", "USD")
-                job_data["salary_source"] = SalarySource.DIRECT_DATA.value
-                if enforce_annual_salary and (
-                    job_data["interval"]
-                    and job_data["interval"] != "yearly"
-                    and job_data["min_amount"]
-                    and job_data["max_amount"]
-                ):
-                    convert_to_annual(job_data)
-            else:
-                if country_enum == Country.USA:
-                    (
-                        job_data["interval"],
-                        job_data["min_amount"],
-                        job_data["max_amount"],
-                        job_data["currency"],
-                    ) = extract_salary(
-                        job_data["description"],
-                        enforce_annual_salary=enforce_annual_salary,
-                    )
-                    job_data["salary_source"] = SalarySource.DESCRIPTION.value
+                job_data["salary_source"] = SalarySource.DESCRIPTION.value
 
-            job_data["salary_source"] = (
-                job_data["salary_source"]
-                if "min_amount" in job_data and job_data["min_amount"]
-                else None
-            )
+        job_data["salary_source"] = (
+            job_data["salary_source"]
+            if "min_amount" in job_data and job_data["min_amount"]
+            else None
+        )
 
-            #naukri-specific fields
-            job_data["skills"] = (
-                ", ".join(job_data["skills"]) if job_data["skills"] else None
-            )
-            job_data["experience_range"] = job_data.get("experience_range")
-            job_data["company_rating"] = job_data.get("company_rating")
-            job_data["company_reviews_count"] = job_data.get("company_reviews_count")
-            job_data["vacancy_count"] = job_data.get("vacancy_count")
-            job_data["work_from_home_type"] = job_data.get("work_from_home_type")
+        #naukri-specific fields
+        job_data["skills"] = (
+            ", ".join(job_data["skills"]) if job_data["skills"] else None
+        )
+        job_data["experience_range"] = job_data.get("experience_range")
+        job_data["company_rating"] = job_data.get("company_rating")
+        job_data["company_reviews_count"] = job_data.get("company_reviews_count")
+        job_data["vacancy_count"] = job_data.get("vacancy_count")
+        job_data["work_from_home_type"] = job_data.get("work_from_home_type")
 
-            job_df = pd.DataFrame([job_data])
-            jobs_dfs.append(job_df)
+        job_df = pd.DataFrame([job_data])
+        jobs_dfs.append(job_df)
 
     if jobs_dfs:
         # Step 1: Filter out all-NA columns from each DataFrame before concatenation
