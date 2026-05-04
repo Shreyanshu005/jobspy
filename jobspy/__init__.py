@@ -12,6 +12,7 @@ from jobspy.google import Google
 from jobspy.indeed import Indeed
 from jobspy.linkedin import LinkedIn
 from jobspy.naukri import Naukri
+from jobspy.hackernews import HackerNewsScraper
 from jobspy.model import JobType, Location, JobResponse, Country, Site
 from jobspy.model import SalarySource, ScraperInput
 from jobspy.util import (
@@ -64,6 +65,7 @@ def scrape_jobs(
         Site.BAYT: BaytScraper,
         Site.NAUKRI: Naukri,
         Site.BDJOBS: BDJobs,
+        Site.HACKER_NEWS: HackerNewsScraper,
     }
     set_logger_level(verbose)
     job_type = get_enum_from_value(job_type) if job_type else None
@@ -111,6 +113,7 @@ def scrape_jobs(
         cap_name = site.value.capitalize()
         site_name_display = "ZipRecruiter" if cap_name == "Zip_recruiter" else cap_name
         site_name_display = "LinkedIn" if cap_name == "Linkedin" else cap_name
+        site_name_display = "HackerNews" if cap_name == "Hacker_news" else site_name_display
         create_logger(site_name_display).info(f"finished scraping for query: {term}")
         return site, scraped_data
 
@@ -227,4 +230,5 @@ def scrape_jobs(
 # Add BDJobs to __all__
 __all__ = [
     "BDJobs",
+    "HackerNewsScraper",
 ]

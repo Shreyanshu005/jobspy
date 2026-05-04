@@ -1,0 +1,75 @@
+id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type
+hn-22665626,hacker_news,https://news.ycombinator.com/item?id=22665626,,Software engineer(s) + Operations and Finance,Secfi,"Amsterdam, the Netherlands + San Francisco",2020-03-23,,,,,,,False,,,,,"Secfi | Software engineer(s) + Operations and Finance | Amsterdam, the Netherlands + San Francisco | EUR 50-150k + equity
+Secfi is a VC-backed fintech start-up that helps start-ups and employees better manage equity compensation. We do this by providing shareholders of private companies with liquidity so that they can exercise their options or access capital for personal use. We build technology products that help private company employees make the most of their equity and make more informed decisions. By simplifying their equity compensation, employees can spend more time on things they love doing most. We have offices in Amsterdam and San Francisco.
+
+For example: one of the most complicated things for employees is figuring out how much taxes they need to pay when exercising their Incentive Stock Options or Non-qualified Stock Options.
+
+The tax planning tool inside our dashboard does just that: <https://www.secfi.com/#gif-container>
+
+An exciting challenge we’re working on next is an exercise planning tool that tells you what you should do with your equity based on your personal. Things have been going very well here at Secfi, and we’re looking to add 10 more people to our Amsterdam engineering team.
+
+We have a variety of engineering vacancies including a VP of engineering, frontend, backend Python and full stack JavaScript engineers: <https://www.secfi.com/careers/#positions>",,,,,,,,,,,,,,
+hn-22665649,hacker_news,https://news.ycombinator.com/item?id=22665649,,DevOps Engineer,The Pacific Financial Group,REMOTE (US based),2020-03-23,,,,,,,True,,,,,"The Pacific Financial Group | DevOps Engineer | REMOTE (US based) | Full Time | tpfg.com
+
+The Pacific Financial Group Inc. (‘TPFG’) is an innovative, fast growing investment advisory and WealthTech company with $3 Billion in assets under management.
+
+My remote team is adding a new DevOps engineer to rapidly expand the delivery of our new enterprise risk assessment and monitoring platform for financial advisors. This is a great opportunity for a mid-level engineer looking to gain experience from our staff that has been working in this space for many years. Our current stack includes:
+
+```
+  (Backend) Python + Apache Airflow
+  (Databases) MySQL
+  (Frontend) Vue.js
+  (Infrastructure) AWS
+```
+
+In addition to being fully remote, our benefits include:
+
+```
+  100% Company paid Medical, Dental, and Vision insurance coverage for employee
+  Scheduled Holidays, following the NYSE calendar
+  Untracked PTO plan
+  Participation and matching in company 401K plan
+```
+
+We also have an opening for an onsite Cybersecurity Analyst at our Bellevue, WA office. All our positions are listed on our company website: <https://www.tpfg.com/careers/>
+
+If interested, send your resume to: careers (at) tpfg.com or PM me",,,,,,,,,,,,,,
+hn-22665688,hacker_news,https://news.ycombinator.com/item?id=22665688,,Full Time,Sequoia Capital,Platform Engineer,2020-03-23,,,,,,,True,,,,,"Sequoia Capital | Full Time | Platform Engineer | <https://www.sequoiacap.com>
+
+We're growing our technology team to shape the future of investing. Hiring right now for a Platform Engineer, an Application Engineer, and a Security Analyst. Our stack includes Ruby on Rails, Python, Javascript (Vue, React), Postgres, Spark/Scala, Nginx, AWS & Heroku. More info here: <https://share.getcloudapp.com/NQuZBdP2>
+
+Menlo Park preferred. REMOTE can be considered as well.
+
+Please email me if you are interested in any of these roles. I'll respond fast. crocker@sequoiacap.com",,,,,,,,,,,,,,
+hn-22665705,hacker_news,https://news.ycombinator.com/item?id=22665705,,"Ann Arbor MI, Austin TX, Remote",Duo Security,"Full time Duo is not slowing down its hiring during all of this.  With our focus on MFA and Zero Trust / Beyond Corp, our products are positioned to help companies transition to remote.  We were recently acquired by Cisco who was named a leader in the ""2019 Forrester Zero Trust Platform Wave"". I'm working in DevOps where our stack includes Python, Docker, Ansible, and AWS. I know our backend is written in Python. We also have iOS, Android, and Windows apps as well as Chrome extensions. Normally, our teams are mostly divided between the Ann Arbor and Austin offices. The split offices ensured we had a remote-friendly environment.  This made the transition to full remote relatively painless for us. If you have questions, feel free to each out to me ""<username> at duosecurity dot com"". In general, we are looking to hire for a variety of roles, including - Backend - Mobile - UX and Design - SRE - Security Engineers See  https://jobs.cisco.com/jobs/SearchJobs/Duo%20Security?3_109_...",2020-03-23,,,,,,,True,,,,,"Duo Security | Ann Arbor MI, Austin TX, Remote | Full time
+
+Duo is not slowing down its hiring during all of this. With our focus on MFA and Zero Trust / Beyond Corp, our products are positioned to help companies transition to remote. We were recently acquired by Cisco who was named a leader in the ""2019 Forrester Zero Trust Platform Wave"".
+
+I'm working in DevOps where our stack includes Python, Docker, Ansible, and AWS. I know our backend is written in Python. We also have iOS, Android, and Windows apps as well as Chrome extensions.
+
+Normally, our teams are mostly divided between the Ann Arbor and Austin offices. The split offices ensured we had a remote-friendly environment. This made the transition to full remote relatively painless for us.
+
+If you have questions, feel free to each out to me ""<username> at duosecurity dot com"".
+
+In general, we are looking to hire for a variety of roles, including
+
+- Backend
+
+- Mobile
+
+- UX and Design
+
+- SRE
+
+- Security Engineers
+
+See [https://jobs.cisco.com/jobs/SearchJobs/Duo%20Security?3\_109\_...](https://jobs.cisco.com/jobs/SearchJobs/Duo%20Security?3_109_3=%5B%22169482%22%5D&3_12_3=%5B%22186%22%2C%22194%22%2C%22187%22%5D)",,,,,,,,,,,,,,
+hn-22665902,hacker_news,https://news.ycombinator.com/item?id=22665902,,"London, United Kingdom",Cytora,Full Time,2020-03-23,,,,,,,False,,,,,"Cytora | London, United Kingdom | Full Time | ONSITE (WFH currently due to covid) | Golang, JavaScript and Python | <https://cytora.com>
+
+I'm the CTO at Cytora, a small and experienced B2B product team laser focused on bringing technology to transform the commercial insurance industry.
+
+Using our API platform, insurers can underwrite more accurately and efficiently, and deliver fairer prices to their customers.
+
+Our engineering team are proud to be one of the best places to build data products in Go, deployed on a strong core platform and cloud-native architecture.
+
+Email me at aeneas AT cytora.com to learn more",,,,,,,,,,,,,,

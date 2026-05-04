@@ -7,6 +7,7 @@ def search_jobs():
     # Targeted search for freshers/interns in remote roles
     search_terms = [
         "Software Engineer Intern", 
+        "Fullstack Intern", 
         "Frontend Intern", 
         "Backend Intern", 
         "iOS Intern",
@@ -19,7 +20,7 @@ def search_jobs():
     hours_old = 168  # 7 days
     is_remote = True
     
-    print(f"--- Starting Remote Entry-Level/Intern Search ---")
+    print(f"--- Starting Remote Entry-Level/Intern Search (Incl. HN) ---")
     print(f"Terms: {', '.join(search_terms)}")
     print(f"Location: {location} (Remote Only)")
     print(f"Max Results per (Site x Term): {results_wanted}")
@@ -28,7 +29,7 @@ def search_jobs():
 
     try:
         jobs = scrape_jobs(
-            site_name=["indeed", "linkedin", "zip_recruiter"],
+            site_name=["indeed", "linkedin", "zip_recruiter", "hacker_news"],
             search_term=search_terms,
             location=location,
             distance=100,
@@ -44,18 +45,23 @@ def search_jobs():
         
         if not jobs.empty:
             # Sort by date posted (newest first)
-            jobs['date_posted'] = pd.to_datetime(jobs['date_posted'])
+            # Handle possible NaT in date_posted
+            jobs['date_posted'] = pd.to_datetime(jobs['date_posted'], errors='coerce')
             jobs = jobs.sort_values(by='date_posted', ascending=False)
             
             # Generate filename
             timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-            filename = f"remote_fresher_jobs_{timestamp}.csv"
+            filename = f"remote_jobs_with_hn_{timestamp}.csv"
             
             jobs.to_csv(filename, quoting=csv.QUOTE_NONNUMERIC, escapechar="\\", index=False)
             print(f"Results saved to: {filename}")
             
+            # Show summary by site
+            print("\nSummary by Site:")
+            print(jobs['site'].value_counts())
+            
             # Show top 10 newest jobs
-            print("\nTop 10 Newest Remote Entry-Level/Intern Jobs:")
+            print("\nTop 10 Newest Remote Jobs:")
             print(jobs[["site", "title", "company", "date_posted"]].head(10))
         else:
             print("No jobs were found with the given criteria.")
